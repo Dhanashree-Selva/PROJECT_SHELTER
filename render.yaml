@@ -27,7 +27,7 @@ services:
     name: project-shelter-web
     runtime: static
     rootDir: frontend
-    buildCommand: npm ci && npm run build
+    buildCommand: rm -rf node_modules package-lock.json && npm install && npm run build
     staticPublishPath: dist
     routes:
       - type: rewrite
