@@ -1,0 +1,43 @@
+services:
+  # ---------------------------------------------------------
+  # 1. FastAPI Backend + AI/ML & LP Optimization Service
+  # ---------------------------------------------------------
+  - type: web
+    name: project-shelter-api
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install --upgrade pip && pip install -r requirements.txt && python app/ml/train.py
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: ENVIRONMENT
+        value: production
+      - key: DEBUG
+        value: false
+      - key: CORS_ORIGIN_REGEX
+        value: https://.*\.onrender\.com
+
+  # ---------------------------------------------------------
+  # 2. React + Vite Static Site Frontend
+  # ---------------------------------------------------------
+  - type: web
+    name: project-shelter-web
+    runtime: static
+    rootDir: frontend
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    envVars:
+      - key: NODE_VERSION
+        value: 20.18.0
+      - key: VITE_API_BASE_URL
+        fromService:
+          type: web
+          name: project-shelter-api
+          envVarKey: RENDER_EXTERNAL_URL

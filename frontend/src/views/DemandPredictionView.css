@@ -1,0 +1,200 @@
+/* Demand Prediction View Styles */
+
+.demand-prediction-view {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.view-page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.view-tag-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.model-version {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.view-page-title {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--text-white);
+  letter-spacing: -0.5px;
+}
+
+.view-page-desc {
+  font-size: 13px;
+  color: var(--text-secondary);
+  max-width: 800px;
+  margin-top: 4px;
+}
+
+.model-accuracy-badge {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-medium);
+  border-radius: 8px;
+  padding: 10px 16px;
+}
+
+.acc-label {
+  display: block;
+  font-size: 10px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+}
+
+.acc-val {
+  font-size: 16px;
+  font-weight: 800;
+}
+
+/* Simulator controls */
+.simulator-controls-strip {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  background: rgba(14, 25, 48, 0.9);
+  flex-wrap: wrap;
+}
+
+.sim-control-item {
+  flex: 1;
+  min-width: 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sim-label-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.sim-title {
+  font-weight: 600;
+  color: var(--text-white);
+}
+
+.sim-value-pill {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--accent-cyan);
+  background: rgba(0, 210, 255, 0.15);
+  padding: 2px 8px;
+  border-radius: 4px;
+  border: 1px solid rgba(0, 210, 255, 0.3);
+}
+
+.sim-slider {
+  width: 100%;
+  accent-color: var(--accent-cyan);
+  cursor: pointer;
+  height: 6px;
+  background: var(--bg-surface);
+  border-radius: 3px;
+}
+
+.slider-ticks {
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  color: var(--text-muted);
+}
+
+.sim-status-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  border-left: 1px solid var(--border-subtle);
+  padding-left: 20px;
+}
+
+.sim-meta-title {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.sim-meta-val {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.sim-meta-sub {
+  font-size: 10px;
+  color: var(--text-dim);
+}
+
+/* Chart Grid */
+.prediction-grid-row {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 20px;
+}
+
+.features-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.feature-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.feat-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-white);
+}
+
+.feat-track {
+  width: 100%;
+  height: 6px;
+  background: var(--bg-surface);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.feat-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #0284C7, #00D2FF);
+  border-radius: 3px;
+}
+
+.feat-desc {
+  font-size: 10px;
+  color: var(--text-muted);
+}
+
+.rec-text {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 1100px) {
+  .prediction-grid-row {
+    grid-template-columns: 1fr;
+  }
+}
+

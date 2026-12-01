@@ -1,0 +1,163 @@
+/* Reports View Styles */
+
+.reports-view {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.report-actions-row {
+  display: flex;
+  gap: 10px;
+}
+
+.sitrep-document-panel {
+  background: rgba(14, 22, 38, 0.95);
+  border: 1px solid var(--border-bright);
+  border-radius: 10px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+.sitrep-doc-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 16px;
+  border-bottom: 2px solid var(--border-medium);
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.sitrep-header-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.sitrep-badge-emblem {
+  background: var(--accent-blue-deep);
+  color: #FFF;
+  font-family: var(--font-mono);
+  font-weight: 800;
+  font-size: 13px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid var(--accent-cyan);
+}
+
+.sitrep-doc-title {
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--text-white);
+  letter-spacing: 0.5px;
+}
+
+.sitrep-doc-sub {
+  font-size: 11px;
+  font-family: var(--font-mono);
+  color: var(--accent-cyan);
+}
+
+.sitrep-meta-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.sitrep-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sitrep-section-title {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--accent-blue);
+  letter-spacing: 0.5px;
+}
+
+.sitrep-prose {
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--text-primary);
+}
+
+.sitrep-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.sitrep-kpi-box {
+  background: rgba(10, 16, 29, 0.8);
+  border: 1px solid var(--border-subtle);
+  border-radius: 6px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+}
+
+.kpi-k {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.kpi-v {
+  font-size: 18px;
+  font-weight: 800;
+  margin: 4px 0;
+}
+
+.kpi-s {
+  font-size: 10px;
+  color: var(--text-dim);
+}
+
+.sitrep-signoff-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-subtle);
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.signoff-authority {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.auth-name {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-white);
+  display: block;
+}
+
+.auth-title {
+  font-size: 11px;
+  color: var(--text-muted);
+  display: block;
+}
+
+.signoff-hash {
+  font-size: 11px;
+  color: var(--text-dim);
+}
+
+@media (max-width: 900px) {
+  .sitrep-kpi-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+

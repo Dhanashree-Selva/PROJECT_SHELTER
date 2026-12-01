@@ -1,0 +1,11 @@
+{
+  "model_name": "RandomForestRegressor",
+  "n_estimators": 100,
+  "max_depth": 12,
+  "train_samples": 2000,
+  "test_samples": 500,
+  "mae": 6270.64,
+  "rmse": 8817.1,
+  "r2_score": 0.9795,
+  "dataset_notice": "Model trained on synthetic disaster scenarios for simulation benchmarking. Data generated with reproducible seed=42 using demographic and hydrological functions."
+}
